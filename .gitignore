@@ -1,8 +1,22 @@
-node_modules/
-users.db
-админ
-.idea/
-__pycache__/
+# Базы данных
 *.db
+*.sqlite3
+*.sqlite
+
+# Окружение и кэш
+__pycache__/
+.idea/
+.vscode/
+venv/
 .venv/
 .env
+
+# Загрузки и зависимости
+my_auth_backend/uploads/
+node_modules/
+build/
+
+users.db
+node_modules/
+.idea/
+админ
