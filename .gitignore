@@ -1,0 +1,8 @@
+node_modules/
+users.db
+админ
+.idea/
+__pycache__/
+*.db
+.venv/
+.env
